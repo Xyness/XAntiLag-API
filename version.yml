@@ -1,11 +1,11 @@
 # Version
-version: 2.2
+version: 2.2.1
 
 # Update date
-date: 07/12/2026
+date: 10/12/2026
 
 # Update notes
 update-notes:
-- "Hoppers and villager farms keep working"
-- "A live monitor and an unstack command for staff"
-- "Needs XCore 2.0.1"
+- "Ready for Minecraft 26.4"
+- "Folia and Prism: TPS guard and villagers fixed"
+- "No more duplicated mobs or lost stacks"
